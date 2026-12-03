@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.Softaculous", "src\Innovayse.Hostpanel.Plugins.Softaculous\Innovayse.Hostpanel.Plugins.Softaculous.csproj", "{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E811}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.Softaculous.Tests", "tests\Innovayse.Hostpanel.Plugins.Softaculous.Tests\Innovayse.Hostpanel.Plugins.Softaculous.Tests.csproj", "{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E812}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E811}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E811}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E811}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E811}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E812}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E812}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E812}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E2D41B6-27C9-4F5A-9B13-6A0C7D35E812}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

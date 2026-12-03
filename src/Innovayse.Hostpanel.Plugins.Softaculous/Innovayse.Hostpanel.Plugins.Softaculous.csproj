@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Innovayse.Hostpanel.Plugins.Softaculous</AssemblyName>
+    <RootNamespace>Innovayse.Hostpanel.Plugins.Softaculous</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>Softaculous licence plugin for Hostpanel: orders, moves, cancels and reads Softaculous licences through the Softaculous NOC reseller API.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ExcludeAssets="runtime" keeps the SDK assembly out of the plugin's own output: the host already loads it, and a
+         second copy breaks every cast (the host refuses such a package). -->
+    <PackageReference Include="Hostpanel.Sdk" ExcludeAssets="runtime" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="plugin.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Runtime.CompilerServices.InternalsVisibleToAttribute">
+      <_Parameter1>Innovayse.Hostpanel.Plugins.Softaculous.Tests</_Parameter1>
+    </AssemblyAttribute>
+  </ItemGroup>
+</Project>
