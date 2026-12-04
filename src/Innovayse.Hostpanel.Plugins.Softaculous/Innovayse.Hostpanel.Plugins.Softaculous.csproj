@@ -2,7 +2,7 @@
   <PropertyGroup>
     <AssemblyName>Innovayse.Hostpanel.Plugins.Softaculous</AssemblyName>
     <RootNamespace>Innovayse.Hostpanel.Plugins.Softaculous</RootNamespace>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Description>Softaculous licence plugin for Hostpanel: orders, moves, cancels and reads Softaculous licences through the Softaculous NOC reseller API.</Description>
   </PropertyGroup>
 
@@ -14,6 +14,7 @@
 
   <ItemGroup>
     <None Include="plugin.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="assets/icon.png" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

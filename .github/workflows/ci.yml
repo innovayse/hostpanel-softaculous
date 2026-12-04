@@ -56,9 +56,11 @@ jobs:
           cp "$out/Innovayse.Hostpanel.Plugins.Softaculous.dll" dist/softaculous/
           cp "$PROJECT_DIR/plugin.json" dist/softaculous/
           cp CHANGELOG.md dist/softaculous/
+          mkdir -p dist/softaculous/assets
+          cp "$PROJECT_DIR/assets/icon.png" dist/softaculous/assets/
           count=$(find dist/softaculous -type f | wc -l)
-          if [ "$count" -ne 3 ]; then
-            echo "Expected the assembly, the manifest, and the changelog only, found $count files."
+          if [ "$count" -ne 4 ]; then
+            echo "Expected the assembly, the manifest, the changelog and the icon only, found $count files."
             exit 1
           fi
           if [ -e "$out/Hostpanel.Sdk.dll" ]; then
